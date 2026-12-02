@@ -156,6 +156,26 @@ Zurück in der **Gebietsplanung** ist das Polygon für das Gebiet voll automatis
 
 ![grafik](https://user-images.githubusercontent.com/99329016/158540878-4b87d58c-d804-4fe5-8be3-70e9f7d8cbb8.png "Automatisch erzeugtes Polygon")
 
+### Gebietsgrenzen nach Zuordnungsänderungen aktualisieren
+
+Voronoi und Gummiband bestimmen ausschließlich, wie die Gebietsflächen
+dargestellt werden. Die Zuordnung der Gebäude zu den Verteilbezirken
+bleibt davon unberührt.
+
+Wenn Sie die Zuordnung einzelner Gebäudepunkte ändern, passen sich
+die vorhandenen Gebietsflächen **bei beiden Darstellungsarten nicht
+automatisch an**.
+
+Damit die Gebietsgrenze den aktuellen Zuordnungen entspricht:
+
+1. Löschen Sie die vorhandene Gebietsfläche in der Kartenansicht.
+   Löschen Sie dabei **nur die Fläche, nicht den Verteilbezirk**.
+2. Öffnen Sie **Administration → Verteilbezirke** und markieren Sie
+   den betreffenden Verteilbezirk.
+3. Wählen Sie **Markierte Verteilbezirke → Polygone erzeugen → Anwenden**.
+
+Das Polygon wird anhand der aktuellen Gebäudezuordnungen neu erzeugt.
+
 ### Gummiband oder Voronoi
 MultiRoute Go! bietet zwei Darstellungsarten für Verteilbezirke. Wählen Sie die passende Darstellung für Ihre Aufgabenstellung. Automatisch erzeugte Polygone können mit der Gummiband-Methode oder als Voronoi-Polygone dargestellt werden. Die Darstellungsart ist je **[Ausgabe](administration.md#ausgaben)** einstellbar und kann jederzeit geändert werden.
 
@@ -216,6 +236,15 @@ Fehlt ein Gebäude auf der Karte, können Sie es zunächst in der [Adressverwalt
 Zum **Entfernen einer einzelnen Koordinate** drücken Sie einfach die "kaputte Büroklammer" und die Zuordnung des Gebäudes verschwindet. Im Bsp. hier wird das Gebäude also anschließend rot.
 ![grafik](https://user-images.githubusercontent.com/99329016/168282544-d87c7d8c-36b3-448e-bd4f-e7453f1eb8ce.png "Manuell Zuordnung löschen")
 
+### Über das Weltkugel-Symbol zuordnen
+
+Über das Weltkugel-Symbol können Sie einen Gebäudepunkt einem
+Verteilbezirk zuordnen.
+
+**Achten Sie auf die genaue Bezeichnung des Zielbezirks:** Wenn Sie
+eine noch nicht vorhandene Bezeichnung eingeben, wird ein neuer
+Verteilbezirk angelegt. Eine verkürzte Eingabe kann deshalb
+versehentlich einen zusätzlichen Bezirk erzeugen.
 
 
 ## Weitere Funktionen
