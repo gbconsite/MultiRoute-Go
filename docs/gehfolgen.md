@@ -237,10 +237,56 @@ Wie Sie Transportmittel, Standardgeschwindigkeiten, Stoppzeiten und
 Dichteklassen hinterlegen, erfahren Sie unter
 [Administration → Transportmittel](https://go.multiroute.de/handbuch/administration/#transportmittel).
 
+## Rüstzeit
+
+Die Rüstzeit berücksichtigt die Vorbereitung der Zustellung,
+beispielsweise das Sortieren und Bereitstellen der Sendungen.
+
+Sie wird zusätzlich zu den Wege-, Stopp- und Steckzeiten berücksichtigt.
+
+### Feste und mengenabhängige Rüstzeit
+
+Die Rüstzeit kann sich aus zwei Bestandteilen zusammensetzen:
+
+- **Feste Rüstzeit:** Ein festgelegter Zeitbetrag je Gehfolge,
+  angegeben in Minuten.
+- **Mengenabhängige Rüstzeit:** Ein zusätzlicher Zeitbetrag je
+  Exemplar, angegeben in Sekunden.
+
+Die mengenabhängige Rüstzeit wird zur festen Rüstzeit addiert.
+Welche Mengen zugrunde liegen, hängt von der Verteilart und
+der eingerichteten Datenübernahme ab.
+
+### Rüstzeit in den Ergebnissen
+
+Die reine **„Dauer Strecke“** enthält keine Rüstzeit.
+In den entsprechend bezeichneten Gesamtzeiten mit Steck- und
+Rüstzeit wird sie berücksichtigt.
+
 ## Steckzeiten
 
 Wir unterscheiden standarmäßig zwischen der 1. Steckung an einem Gebäude und der 2. Steckung an einem Gebäude. 
 Möchten Sie je Produkt (Zeitung, Zeitschrift, Brief) unterschiedliche Steckzeiten hinterlegen, können wir dies im Rahmen der automatisierten Datenübernahme berücksichtigen.
+
+## Stoppzeit je Gebäude
+
+Die Stoppzeit berücksichtigt den zusätzlichen Zeitaufwand für einen
+Zustellstopp an einem Gebäude, beispielsweise für das Abstellen des
+Fahrrads oder das Aussteigen aus dem Fahrzeug.
+
+Sie wird **einmal je Gebäude mit Zustellung** angesetzt – unabhängig
+davon, wie viele Sendungen dort zugestellt werden. Die Stoppzeit
+kommt zu den Steckzeiten hinzu.
+
+**Beispiel:** An einem Gebäude werden drei Zeitungen zugestellt.
+Die Stoppzeit fällt einmal an. Zusätzlich werden die hinterlegten
+Steckzeiten für die erste und die weiteren Zustellungen berücksichtigt.
+
+Die Stoppzeit wird in **Sekunden** angegeben. Sie können sie beim
+Transportmittel oder direkt beim Verteilbezirk hinterlegen.
+
+Weitere Angaben zu den Transportmitteln finden Sie unter
+[Administration → Transportmittel](administration.md#transportmittel).
 
 ## Zwischenstrecken
 
