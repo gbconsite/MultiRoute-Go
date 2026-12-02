@@ -109,6 +109,30 @@ für die Übernahme in Ihr Verlagssystem ausgeben.
 Die Hausnummernbereiche reichen jeweils bis zum letzten tatsächlich
 vorhandenen Gebäude und werden nach geraden und ungeraden Hausnummern
 unterschieden.
+### Straßenabschnittsexport aufrufen
+
+1. Wählen Sie die gewünschte Ausgabe aus.
+2. Öffnen Sie in der Adressverwaltung den Exportbereich.
+3. Wechseln Sie unter **„Export Ausgabe: …“** zum Reiter
+   **„Straßenabschnitte“**.
+4. Wählen Sie die gewünschten Optionen und klicken Sie auf
+   **„Datei-Export“**.
+
+### Exportoptionen
+
+| Option | Wirkung |
+|---|---|
+| **Nur Abschnitte mit Straßenabschnitts-ID** | Beschränkt den Export auf Abschnitte mit hinterlegter Straßenabschnitts-ID. |
+| **Alle Adressen, ohne Bezirke** | Bildet Straßenabschnitte ohne Berücksichtigung der Bezirkszuordnungen. Verwenden Sie diese Option, wenn Sie ein Straßenverzeichnis ohne Aufteilung nach Verteilbezirken benötigen. |
+| **CSV File ohne UTF-8 BOM** | Erstellt die CSV-Datei ohne zusätzliche UTF-8-Kennung. Aktivieren Sie diese Option, wenn Ihr Zielsystem eine Datei ohne BOM verlangt. |
+
+Ohne die Option **„Alle Adressen, ohne Bezirke“** werden die Adressen
+der aktuellen Ausgabe nach Straßenabschnitt und zugewiesenem
+Verteilbezirk gruppiert.
+
+Gerade und ungerade Hausnummern werden getrennt ausgegeben.
+Die Spalte **„Parität“** kennzeichnet sie mit **G** für gerade
+und **U** für ungerade oder **A** für alle.
 
 **Hinweis:** Für diesen Export benötigen Sie das entsprechende Zusatzmodul.
 Weitere Informationen finden Sie unter
