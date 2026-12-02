@@ -185,6 +185,15 @@ Wie MultiRoute Go! die Stoppdichte ermittelt und daraus die Geschwindigkeit
 für die Zustellstrecke ableitet, erläutert
 [Gehfolgenberechnung → Dichteabhängige Geschwindigkeit](https://go.multiroute.de/handbuch/gehfolgen/#dichteabhangige-geschwindigkeit).
 
+#### Dichtematrix importieren und exportieren
+
+In der Bearbeitungsansicht eines Transportmittels stehen Funktionen
+zum Importieren und Exportieren der Dichtematrix zur Verfügung.
+Damit müssen Sie vorhandene Werte nicht erneut einzeln eingeben.
+
+Prüfen Sie nach einem Import die Dichteklassen, ihre Grenzen und die
+zugehörigen Geschwindigkeiten.
+
 ### Synchronisierung mit zusie
 
 Die Transportmittel und ihre Berechnungsvorgaben können auch aus
