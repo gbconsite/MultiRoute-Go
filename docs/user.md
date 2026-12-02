@@ -24,6 +24,14 @@ Ein spezielles Nutzerprofil passend zum Zusatzmodul [Gebiets-Adressliste für di
 ## Straßenanpassung ##
 Diese User dürfen Anpassungen an den Straßen vornehmen (wenn Zusatzmodul [Straßenanpassungen](zusatzmodule.md#straenanpassungen) beauftragt).
 
+## Routing-Debuginfo
+
+Diese Berechtigung ermöglicht die Anzeige der Routing-Debuginfo
+in der Karte. Die zusätzlichen Ebenen helfen dabei, mögliche
+Ursachen für unerwartete Routenverläufe zu erkennen.
+
+Die Erläuterungen zu den Ebenen und ihren Farben finden Sie unter
+[Gehfolgenberechnung → Routing Debuginfo](gehfolgen.md#routing-debuginfo).
 
 # Rollen Gebiet #
 ![grafik](https://user-images.githubusercontent.com/99329016/181507753-0196222e-ca54-455d-a8e6-b14488eee48b.png)
