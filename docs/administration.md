@@ -148,6 +148,18 @@ Für jedes Transportmittel können Sie folgende Angaben pflegen:
 | Schwellwert Zwischenstrecken (Meter) | Entfernungsgrenze für die Behandlung einer Verbindung als Zwischenstrecke |
 | Stoppzeit in Sekunden | Transportmittelspezifische Zeitvorgabe für Stopps |
 
+### Dichteabhängige Geschwindigkeit aktivieren
+
+Damit MultiRoute Go! die Geschwindigkeit anhand der Dichtematrix
+ermittelt, müssen folgende Einstellungen gesetzt sein:
+
+1. Die Kundenoption **„Dichtematrix“** ist freigeschaltet.
+2. Für die gewünschte Ausgabe ist **„Dichtematrix verwenden“** aktiviert.
+3. Dem Verteilbezirk ist das passende Transportmittel mit einer
+   hinterlegten Dichtematrix zugeordnet.
+
+Fehlt die Einstellung zur Dichtematrix, wenden Sie sich an Ihren Administrator oder unseren Kundenservice.
+
 ### Dichtematrix hinterlegen
 
 Mit einer Dichtematrix legen Sie fest, welche Geschwindigkeit bei einer
@@ -167,9 +179,7 @@ Jedes Transportmittel kann eine eigene Dichtematrix erhalten. So können
 beispielsweise für Fahrrad, eBike und Auto bei gleicher Stoppdichte
 unterschiedliche Geschwindigkeiten angesetzt werden.
 
-Die Dichtematrix basiert auf Geschwindigkeitswerten von **Markus Bohl**.
-Die Klassen und Geschwindigkeiten können für das jeweilige Transportmittel
-individuell hinterlegt werden.
+Die Dichtematrix kann auf Geschwindigkeitswerten von **Markus Bohl** basieren oder ab Sie hinterlegen selbst die Klassen und Geschwindigkeiten können für das jeweilige Transportmittel. Gerne unterstützen wir hierbei.
 
 Wie MultiRoute Go! die Stoppdichte ermittelt und daraus die Geschwindigkeit
 für die Zustellstrecke ableitet, erläutert
