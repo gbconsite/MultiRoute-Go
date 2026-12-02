@@ -85,6 +85,23 @@ So dient der Übersichtsplan der räumlichen Orientierung im Bezirk.
 Das Beschriftungsfeld unten rechts enthält die Bezirkskennung und
 ergänzende Angaben wie den Ortsnamen und das Unternehmen.
 
+### Papierformat und Hintergrundkarte
+
+Für großflächige Verteilbezirke oder Bezirke mit vielen Gebäuden kann
+ein größeres Papierformat die Lesbarkeit der Bezirkskarte verbessern.
+
+Welche Papierformate verwendet werden können, hängt von der
+gewählten Hintergrundkarte ab:
+
+| Hintergrundkarte | Papierformate |
+|---|---|
+| Eigene Hintergrundkarte von MultiRoute Go! | Auch DIN A0 und DIN A1 möglich |
+| Basemap | Bis einschließlich DIN A2 |
+
+Wenn Sie eine Bezirkskarte in DIN A0 oder DIN A1 benötigen, verwenden
+Sie die eigene Hintergrundkarte von MultiRoute Go!.
+
+Die Einstellungen dafür nehmen Sie direkt in den Kundeneinstellungen vor.
 
 ## Gehfolge
 PDF der optimierten Gehfolge inkl. der an den Gebäuden vermerkten Bemerkungen.
