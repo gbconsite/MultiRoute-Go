@@ -88,6 +88,18 @@ Die Farbgebung in MultiRoute Go! sagt einen Blick etwas über die Bedeutung eine
 
 ![grafik](https://user-images.githubusercontent.com/99329016/161265829-4d7e3cc2-28f8-43e2-ab77-0fda8391596c.png "Beispiele für Punkteinfärbungen in MultiRoute Go!")
 
+### Ausgewählte Gebäudepunkte erkennen
+
+Ausgewählte Gebäudepunkte werden mit einem **dunkelblauen Ring**
+hervorgehoben. Die eigentliche Punktfarbe zeigt weiterhin den Status
+des Gebäudes gemäß der Tabelle oben.
+
+Die Auswahlmarkierungen bleiben auch beim Herauszoomen sichtbar.
+
+Wenn Sie nur den ausgewählten Verteilbezirk anzeigen möchten,
+verwenden Sie **„Auswahl filtern“** in der linken Seitenleiste.
+Mit **„Auswahl aufheben“** werden wieder alle Verteilbezirke angezeigt.
+
 ## Gebiete bearbeiten
 Nur ein **aktives Gebiet** kann bearbeitet werden. Aktiv ist ein Gebiet dann, wenn es **blau** hinterlegt ist. Die Gebäudepunkte haben einen **grünen Kringel** (statt  schwarzem Kringel). Sie aktivieren ein Gebiet entweder durch Anklicken auf der Karte oder über die Suche auf der linken Seite, in dem Sie bei Filter die Gebietsnummer (oder -name) eingeben.
 
