@@ -174,8 +174,20 @@ Bei Hybrid-Zustellung mit wenig Briefen innerhalb eines Bezirks ohne automatisch
 :fontawesome-solid-file-pdf: [Klickbare Karte](https://gbconsite.de/wp-content/uploads/2019/10/Klickbare-Karte-MultiRouteGo-Zusatzmodul.pdf)
 
 Ein Link zur direkten Verwendung in App, Portal oder direkt an die Träger. Zum Rein- und Rauszoomen. Einmalig gültiger Link oder permanter Link. 
-Unser beliebtestes Zusatzmodul!
 
+⭐ **Unser beliebtestes Zusatzmodul!**
+
+### Eigenen Standort in der klickbaren Karte anzeigen
+
+Über das **Fadenkreuz-Symbol** können Sie Ihren aktuellen Standort
+in der klickbaren Karte anzeigen lassen. Das erleichtert die
+Orientierung im Verteilbezirk.
+
+Erlauben Sie bei einer entsprechenden Nachfrage des Browsers
+den Zugriff auf Ihren Standort.
+
+Mit einem erneuten Klick auf das Fadenkreuz-Symbol blenden Sie
+die Standortanzeige wieder aus.
 
 ##Straßenanpassungen##
 
@@ -183,7 +195,26 @@ Unser beliebtestes Zusatzmodul!
 
 Nur für Kunden mit InHouse-Lizenz oder dediziertem Server. Machen Sie Anpassungen in den OpenStreetMap (OSM) Daten, die nur für Sie gelten. Also bspw. Straßen, die vorübergehend gesperrt sind markieren oder Fußwege, die im Winter zu matschig werden, rausnehmen. 
 
-🆕 Es können nun auch Wege auf die Positivliste genommen werden - je Verkehrsmittel und mit selbst vergebener Geschwindigkeit.
+### Straßen sperren oder freigeben
+
+Sie können Straßen und Wege für einzelne Verkehrsmittel sperren
+oder über eine **Positivliste** für die Routenberechnung freigeben.
+Außerdem lassen sich eigene Geschwindigkeiten hinterlegen.
+
+Die Anpassungen gelten für Ihre Installation. Die öffentlichen
+OpenStreetMap-Daten werden dadurch nicht verändert.
+
+### Wann werden Straßenanpassungen wirksam?
+
+Eine gespeicherte Straßenanpassung wirkt sich nicht sofort auf
+die Gehfolgenberechnung aus. Sie wird erst bei der nächsten
+Aktualisierung der Routingdaten berücksichtigt.
+
+Der Zeitpunkt dieser Aktualisierung hängt von Ihrer Installation ab.
+
+Bereits berechnete Gehfolgen bleiben unverändert. Berechnen Sie die
+betroffenen Gehfolgen nach der Aktualisierung der Routingdaten neu,
+damit die Anpassung berücksichtigt wird.
 
 
 ##Manuelles Eingreifen in Gehfolgen##
