@@ -344,9 +344,10 @@ Noch häufiger hängen die Probleme nicht mit MultiRoute Go! selbst zusammen, so
 - **Fehlerhafte Einbahnstraßen-Attribute** – eine Straße ist nur in eine Richtung freigegeben, obwohl das in der Realität nicht stimmt oder vielleicht ist auch nur die falsche Richtung angegeben.
 - **Fehlende Anbindungen ans Straßennetz** – einzelne Straßenabschnitte sind nicht mit dem restlichen Netzwerk verbunden. Dadurch entstehen kleine „Inseln“, die von außen nicht erreichbar sind.  
 
-Um diese Fehler zu erkennen können (berechtige User) rechts im Menü zwei Layer aktivieren:
+Um diese Fehler zu erkennen können (berechtige User) rechts im Menü die zum Verkehrsmittel verwendeten Routing-Infos abrufen:
 
-<img width="304" height="456" alt="grafik" src="https://github.com/user-attachments/assets/f7a8f770-1a6d-4c6d-9ceb-695fa31168cd" />
+<img width="319" height="665" alt="grafik" src="https://github.com/user-attachments/assets/e498b1a9-0f1c-4ff7-b051-810e4acc1e82" />
+
 
 
 Diese zusätzlichen Ebenen geben einen Hinweis, wo es aufgrund fehlerhafter OSM-Daten zu Routingproblemen kommt.
