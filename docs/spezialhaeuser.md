@@ -44,6 +44,14 @@ Durck Klick auf das weiße Männchen auf blauem Hintergrund hüpfe ich direkt zu
 
 ❗ Beim Zustellerhaus wird nicht gesteckt! Soll dies geschehen, bitte **nur** als Starthaus festlegen.
 
+### Zugehörige Verteilbezirke einer Abladestelle anzeigen
+
+Klicken Sie in der Karte auf eine Abladestelle beziehungsweise
+ein Zustellerhaus. Die zugehörigen Verteilbezirke werden farblich
+hervorgehoben.
+
+So erkennen Sie, welche Verteilbezirke von derselben Abladestelle
+aus versorgt werden.
 
 ## Start-/Endhaus festlegen
 
@@ -60,6 +68,19 @@ Beide Gebäude müssen sich innerhalb des Verteilbezirks befinden.
 Wie Start- und Endpunkt mit der gewählten Routenform zusammenhängen,
 erläutert der Abschnitt
 [Gehfolgenberechnung → Optimierungsmethode](https://go.multiroute.de/handbuch/gehfolgen/#optimierungsmethode).
+
+### Starthaus automatisch bestimmen
+
+Bei der Berechnungsart **„Rundweg im Verteilbezirk“** können Sie
+**„Starthaus automatisch optimieren“** auswählen.
+
+MultiRoute Go! ermittelt dann das Gebäude im Verteilbezirk mit
+der kürzesten Strecke zum hinterlegten Zustellerhaus beziehungsweise
+zur Abladestelle. Dieses Gebäude wird als Starthaus verwendet.
+
+**Wichtig:** Die Funktion sucht keine neue oder bessere Abladestelle.
+Die hinterlegte Abladestelle bleibt unverändert. Automatisch bestimmt
+wird nur das Gebäude, an dem die Zustellung im Verteilbezirk beginnt.
 
 ## Depot anlegen
 Wenn Sie auch über das [Zusatzmodul "Nachladen"](zusatzmodule.md#nachladen-an-depots) verfügen, können Sie zusätzlich zum Zustellerhaus (Abladestelle) auch weitere Abladestellen, dann **Depots** genannt, anlegen. Ist das Zusatzmodul bei Ihnen aktiviert, gehen Sie wie oben beschrieben vor, setzen aber nicht das :fontawesome-solid-user:{style="color:blue"} Symbol, sondern :fontawesome-solid-box-archive:{style="color:blue"}
