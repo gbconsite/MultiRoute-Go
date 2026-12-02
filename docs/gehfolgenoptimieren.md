@@ -158,7 +158,21 @@ Die Modi bei "Zuordnung":
 - **ersetzen**: Alle Zuordnungen der Adressen werden gelöscht. Dann wird die neue Zuordnung geladen. (Überlappungen mit anderen Gebieten sind nicht möglich.)
   
 - **überschreiben und ersetzen**: Die gesamte alte Zuordnung des Gebietes wird als erstes gelöscht. Alle Zuordnungen der Adressen zu anderen Gebieten werden gelöscht. Dann wird die neue Zuordnung geladen. (Überlappungen mit anderen Gebieten sind nicht möglich.)
-  
+
+### Festgelegte Reihenfolge bei der Berechnung verwenden
+
+Eine gespeicherte oder hochgeladene Reihenfolge wird verwendet,
+wenn bei der Gehfolgenberechnung die Option
+**„Festgelegte Reihenfolge“** aktiviert ist.
+
+MultiRoute Go! berechnet dann die Strecken und Zeiten auf Grundlage
+dieser vorgegebenen Zustellreihenfolge. Die Reihenfolge wird dabei
+nicht erneut optimiert.
+
+Das gilt sowohl für eine hochgeladene Reihenfolge als auch für eine
+manuell angepasste Gehfolge, die Sie mit **„Reihenfolge speichern“**
+gesichert haben.
+
 ## Straßenseite beibehalten (Zusatzmodul)
 Eine weitere Möglichkeit - und besonders beliebt bei der Briefzustellung - ist die Möglichkeit MultiRoute Go! zu "zwingen" für eine bestimmte Straße oder innerhalb eines Ortsteils die "Straßenseite beizubehalten". Also nicht die Straßenseite zu wechseln. Bei der Sortierung von Briefen hilt das, aber auch wenn es weitere logistische Gründe gibt.
 Nach Aktivierung dieses Zusatzmoduls können Sie die bestimmten Gebäude/Straßen in der Adressverwaltung (Gebietsplanung) mit dem Lasso  <img width="32" height="29" alt="grafik" src="https://github.com/user-attachments/assets/c119d66b-89ab-443b-a1c5-fa79c9c2aed3" /> auswählen und in der Adressliste explizit für "Straßenseite beibehalten" auswählen:
