@@ -22,6 +22,23 @@ In Ihrer aktuellen, aktiven Ausgabe können Sie auch jederzeit die Gehfolgen exp
 
 Wie Sie Gehfolgen berechnen und die Ergebnisse aufrufen, erfahren Sie im Kapitel [Gehfolgenberechnung](gehfolgen.md).
 
+### Gebäudeanzahl und Stoppdichte exportieren
+
+Der Gehfolgenexport kann zusätzlich die Anzahl der Gebäude mit
+Zustellung und die Stoppdichte in **Gebäuden je Kilometer** enthalten.
+
+Die Gebäudeanzahl ist nicht mit der Anzahl der Abonnements
+gleichzusetzen: Ein Gebäude mit mehreren Abonnements zählt
+als ein Gebäudestopp.
+
+Für die zusätzlichen Angaben im **CSV-Export** muss die entsprechende
+Export-Erweiterung in den Kundeneinstellungen aktiviert sein.
+Fehlen diese Spalten, wenden Sie sich an Ihren Administrator oder den Kundenservice.
+
+Die Stoppdichte wird unabhängig von dieser Export-Einstellung
+berechnet. Wie sie ermittelt wird, erläutert
+[Gehfolgenberechnung → Dichteabhängige Geschwindigkeit](gehfolgen.md#dichteabhangige-geschwindigkeit).
+
 ## Arbeiten mit Gehfolgenexport
 Sie erhalten zwei Dateien. 
 
