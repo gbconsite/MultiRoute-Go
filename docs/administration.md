@@ -212,6 +212,18 @@ Die Bedeutung der bezirksspezifischen Berechnungsparameter erläutert der Abschn
 
 Um die hinterlegten Werte mehrerer Bezirke zu prüfen oder weiterzuverwenden, können Sie die [Eigenschaften der Verteilgebiete exportieren](exporte.md#eigenschaften-der-verteilgebiete).
 
+### Verteilbezirk löschen oder nur die Gebietsgrenze entfernen
+
+Wenn Sie einen Verteilbezirk vollständig löschen, werden auch
+die zugehörigen berechneten Gehfolgen gelöscht.
+
+Das Entfernen der Gebietsgrenze in der Kartenansicht löscht dagegen
+nur die Geometrie. Der Verteilbezirk und seine Gebäudezuordnungen
+bleiben bestehen.
+
+Prüfen Sie deshalb vor dem Löschen, ob Sie den gesamten Verteilbezirk
+entfernen oder lediglich seine Grenze neu zeichnen möchten.
+
 ## Gehfolgen ##
 Hier finden Sie die bereits berechneten Gehfolgen der aktuell ausgewählten Ausgabe.
 
