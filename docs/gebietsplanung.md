@@ -143,7 +143,7 @@ Ein Gebiet löschen Sie einfach durch Klick auf den :fontawesome-regular-trash-c
 
 ![grafik](https://user-images.githubusercontent.com/99329016/158539630-2c35bcbd-e28b-4bf0-a21b-8dd2925b39cb.png "Bezirk löschen")
 
-Die im Polygon befindlichen Punkte wissen weiterhin, welchem Gebiet sie zugeordnet sind und sind weiterhin grün. Das Polygon dient nur als Hilfsmittel zur Visualisierung. Kontrollieren können Sie das, wenn Sie auf der linken Seite auf die Gebietsnummer klicken und den Gebiet aktivieren. Dort fehlt das Häkchen bei "Geometrie vorhanden", die Gebäudepunkte erscheinen aber auf der Karte mit grünem Kringel. 
+Die im Polygon befindlichen Punkte wissen weiterhin, welchem Gebiet sie zugeordnet sind und sind weiterhin grün. Das Polygon dient nur als Hilfsmittel zur Visualisierung. Kontrollieren können Sie das, wenn Sie auf der linken Seite auf die Gebietsnummer klicken und den Gebiet aktivieren. Dort fehlt das Häkchen bei "Geometrie vorhanden", die Gebäudepunkte erscheinen aber auf der Karte mit dunkelblauem Auswahlring. 
 
 ## Gebiete erzeugen lassen
 Sie können nun das Polygon automatisiert neu erzeugen lassen, in dem Sie auf ```Administration - Verteilbezirke``` gehen. Dort wählen Sie das gewünschte Gebiet aus und drücken unten auf 
