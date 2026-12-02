@@ -16,7 +16,25 @@ Unter ```Administration - Ausgaben``` wählen Sie "Anzeigen". Ganz unten auf der
 
 ![grafik](https://github.com/gbconsite/MultiRoute-Go/assets/99329016/cb291d4c-e27c-4982-8121-9c1f8d963fbf "Upload von Geometrien")
 
-Wir unterstützen bspw. KML (number / description), aber auch weitere Formate. Bitte sprechen Sie uns an!
+### KML-Datei vorbereiten
+
+Damit die Gebietsflächen den richtigen Verteilbezirken zugeordnet
+werden können, müssen die Felder in der KML-Datei wie folgt befüllt sein:
+
+| KML-Feld | Inhalt |
+|---|---|
+| `Name` | Bezirksnummer |
+| `Description` | Bezirksname |
+
+**Beispiel:** Für den Verteilbezirk mit der Nummer „12345“ und dem
+Namen „Innenstadt Nord“ tragen Sie in `Name` den Wert „12345“ und
+in `Description` den Wert „Innenstadt Nord“ ein.
+
+Eine korrekte Darstellung der Datei in einem Kartenprogramm allein
+reicht nicht aus. Prüfen Sie vor dem Import auch die Feldbelegung.
+
+Wenn Ihre Gebietsgrenzen in einem anderen Dateiformat vorliegen,
+sprechen Sie uns bitte an.
 
 Im nächsten Schritt gehen Sie nur noch in ```Administration - Verteilbezirke```, wählen ALLE aus und gehen ganz unten auf "Zuordnung erzeugen". 
 
