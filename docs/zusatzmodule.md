@@ -215,5 +215,7 @@ Hauptstraße 2-52 gerade
 
 und NICHT: 1-999(0) und 2-99(9)8.
 
-
+Wie Sie Straßenabschnitte exportieren und welche Optionen dabei
+zur Verfügung stehen, erfahren Sie unter
+[Exporte → Straßenabschnitte exportieren](exporte.md#straenabschnitte-exportieren).
 
