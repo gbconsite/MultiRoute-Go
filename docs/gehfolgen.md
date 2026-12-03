@@ -397,28 +397,42 @@ Um diese Fehler zu erkennen können (berechtige User) rechts im Menü die zum Ve
 
 
 Diese zusätzlichen Ebenen geben einen Hinweis, wo es aufgrund fehlerhafter OSM-Daten zu Routingproblemen kommt.
+### Farblegenden der Routing-Debuginfo
 
-Die Farben:
+Die Farben zeigen die Geschwindigkeiten im jeweiligen Routingprofil.
+Routinginseln werden unabhängig von ihrer Geschwindigkeit in
+**Magenta (Pink)** dargestellt.
 
-**Zu Fuß**
-
-| Farbe | Bedeutung |
-|-------|-----------|
-| **<span style="color:#FF37EF">PINK</span>** | "Insel" |
-| **<span style="color:#ff0000">ROT</span>** | Geschwindigkeit 0 km/h |
-| **BLASSES <span style="color:#dcffdc">GRÜN</span>** | Geschwindigkeit > 0 km/h |
-| **<span style="color:#90ee90">HELLGRÜN</span>** | Geschwindigkeit > 2 km/h |
-| **<span style="color:#3cb371">GRÜN</span>** | Geschwindigkeit > 4 km/h |
-| **<span style="color:#006400">DUNKELGRÜN</span>** | Geschwindigkeit > 6 km/h |
-
-**Kfz**
+#### Zu Fuß
 
 | Farbe | Bedeutung |
 |-------|-----------|
-| **<span style="color:#FF37EF">PINK</span>** | "Insel" |
-| **<span style="color:#ff0000">ROT</span>** | Geschwindigkeit 0 km/h |
-| **<span style="color:#66c2a5">HELLGRÜN</span>** | Geschwindigkeit > 0 km/h |
-| **<span style="color:#47dda4">GRÜN</span>** | Geschwindigkeit > 25 km/h |
-| **<span style="color:#f46d43">ORANGE</span>** | Geschwindigkeit > 50 km/h |
-| **<span style="color:#9e0142">DUNKELROT</span>** | Geschwindigkeit > 100 km/h |
+| **<span style="color:#FF37EF">MAGENTA (PINK)</span>** | Routinginsel – unabhängig von der Geschwindigkeit |
+| **<span style="color:#ff0000">ROT</span>** | 0 km/h |
+| **<span style="color:#dcffdc">BLASSES GRÜN</span>** | Über 0 bis einschließlich 2 km/h |
+| **<span style="color:#90ee90">HELLGRÜN</span>** | Über 2 bis einschließlich 4 km/h |
+| **<span style="color:#3cb371">GRÜN</span>** | Über 4 bis einschließlich 6 km/h |
+| **<span style="color:#006400">DUNKELGRÜN</span>** | Über 6 km/h |
+
+#### Fahrrad
+
+| Farbe | Bedeutung |
+|-------|-----------|
+| **<span style="color:#FF37EF">MAGENTA (PINK)</span>** | Routinginsel – unabhängig von der Geschwindigkeit |
+| **<span style="color:#ff0000">ROT</span>** | 0 km/h |
+| **<span style="color:#66c2a5">TÜRKISGRÜN</span>** | Über 0 bis einschließlich 10 km/h |
+| **<span style="color:#47dda4">MINTGRÜN</span>** | Über 10 bis einschließlich 20 km/h |
+| **<span style="color:#f46d43">ORANGEROT</span>** | Über 20 bis einschließlich 40 km/h |
+| **<span style="color:#9e0142">DUNKELMAGENTA</span>** | Über 40 km/h |
+
+#### Kfz
+
+| Farbe | Bedeutung |
+|-------|-----------|
+| **<span style="color:#FF37EF">MAGENTA (PINK)</span>** | Routinginsel – unabhängig von der Geschwindigkeit |
+| **<span style="color:#ff0000">ROT</span>** | 0 km/h |
+| **<span style="color:#66c2a5">HELLGRÜN</span>** | Über 0 bis einschließlich 25 km/h |
+| **<span style="color:#47dda4">GRÜN</span>** | Über 25 bis einschließlich 50 km/h |
+| **<span style="color:#f46d43">ORANGE</span>** | Über 50 bis einschließlich 100 km/h |
+| **<span style="color:#9e0142">DUNKELROT</span>** | Über 100 km/h |
 
