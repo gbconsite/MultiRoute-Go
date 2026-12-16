@@ -14,6 +14,12 @@ Die Zeitberechnung berücksichtigt die hinterlegten Einstellungen:
   jeweils angesetzten Geschwindigkeiten.
 - **Steckzeiten:** Die Zeiten für die erste Steckung und weitere
   Steckungen werden separat ausgewiesen und bei der Gesamtzeit berücksichtigt.
+- **Stoppzeiten:** Zusätzlicher Zeitaufwand je Gebäude mit Zustellung,
+  beispielsweise für das Abstellen des Fahrrads. Die Stoppzeit fällt
+  einmal je Gebäude an, unabhängig von der Anzahl der Sendungen.
+- **Rüstzeiten:** Zeit für die Vorbereitung der Zustellung,
+  beispielsweise das Sortieren der Sendungen. Sie kann als fester
+  Betrag je Gehfolge und zusätzlich je Exemplar hinterlegt werden.
 - **Hauszugangsdistanzen:** Die Wege zwischen Straßenankerpunkt und
   Gebäude werden separat ausgewiesen. Ihre Berücksichtigung in der
   Strecken- und Zeitberechnung hängt von den gewählten Einstellungen ab.
