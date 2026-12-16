@@ -65,7 +65,20 @@ Und navigieren Sie sich durch den Assistenten:
 PIPE als Trennzeichen eingeben!
 
 ![grafik](https://github.com/gbconsite/MultiRoute-Go/assets/99329016/5071fdf3-52a5-491e-9646-2f8a44e5add7 "Pipe im Excel Textkonvertierungs-Assistent")
-Unter ERWEITERT noch Punkt und Komma tauschen.
+
+Öffnen Sie im Textkonvertierungs-Assistenten **„Erweitert“** und stellen
+Sie folgende Trennzeichen ein:
+
+- **Dezimaltrennzeichen:** Punkt (`.`)
+- **Tausendertrennzeichen:** Komma (`,`)
+
+So liest Excel die Nachkommastellen korrekt ein. Beispielsweise muss
+der exportierte Wert `3.286` in einem deutsch eingestellten Excel als
+`3,286` erscheinen – nicht als `3286`.
+
+Falls bereits zu große Zahlen angezeigt werden, importieren Sie die
+Datei mit diesen Einstellungen erneut. Ein nachträgliches Ändern der
+angezeigten Nachkommastellen korrigiert falsch eingelesene Werte nicht.
 
 4. Fertig stellen.
 5. Nun können Sie alle Auswertungen in Excel mit korrekter Formatierung durchführen.
