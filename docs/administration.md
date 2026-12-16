@@ -179,10 +179,12 @@ Jedes Transportmittel kann eine eigene Dichtematrix erhalten. So können
 beispielsweise für Fahrrad, eBike und Auto bei gleicher Stoppdichte
 unterschiedliche Geschwindigkeiten angesetzt werden.
 
-Die Dichtematrix kann auf Geschwindigkeitswerten von **Markus Bohl** basieren oder ab Sie hinterlegen selbst die Klassen und Geschwindigkeiten können für das jeweilige Transportmittel. Gerne unterstützen wir hierbei.
+Sie können die Dichteklassen und Geschwindigkeiten nach den Vorgaben von [Markus Bohl](https://www.markus-bohl.com/) oder individuell für jedes Transportmittel festlegen. Gerne unterstützen wir Sie dabei.
 
-Wie MultiRoute Go! die Stoppdichte ermittelt und daraus die Geschwindigkeit
-für die Zustellstrecke ableitet, erläutert
+Ein [Beispiel für eine Fahrrad-Dichtematrix](gehfolgen.md#beispiel-fahrrad)
+zeigt Ihnen die Einteilung und die zugehörigen Geschwindigkeiten.
+
+Wie MultiRoute Go! die Stoppdichte ermittelt und daraus die Geschwindigkeit für die Zustellstrecke ableitet, erläutert
 [Gehfolgenberechnung → Dichteabhängige Geschwindigkeit](https://go.multiroute.de/handbuch/gehfolgen/#dichteabhangige-geschwindigkeit).
 
 #### Dichtematrix importieren und exportieren
