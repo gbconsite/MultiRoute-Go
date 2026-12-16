@@ -9,6 +9,18 @@ Alle MultiRoute Go! Revisionen sind hier mit den letzten Änderungen aufgeführt
 
 ## 2026
 
+### v1.4138 zuletzt vom 15.12.2026
+- [Dichtematrix](https://go.multiroute.de/handbuch/administration/?h=dichte#dichtematrix-hinterlegen) auf 15 Klassen erhöht
+  
+### v1.4122 zuletzt vom 02.12.2026
+- Switch auf Wechsel ["alte" Bezirkskarte](https://go.multiroute.de/handbuch/blog/2026/11/13/mrgo-webinar-am-9-dezember-tr%C3%A4gerdokumente-gemeinsam-weiterdenken/)
+  
+### v1.4114 zuletzt vom 27.11.2026
+- [Click Maps für Bezirke](https://go.multiroute.de/handbuch/zusatzmodule/#klickbare-karte), inkl. Abo-Details bei Einmal-Links
+
+### v1.4113 zuletzt vom 27.11.2026
+- 🆕 [Stoppzeit](https://go.multiroute.de/handbuch/gehfolgen/?h=stoppzeit#stoppzeit-je-gebaude)
+    
 ### v1.4102 zuletzt vom 16.11.2026
 - "[Gruppen](https://go.multiroute.de/handbuch/blog/2026/11/26/neu-in-multiroute-go-ausgaben-jetzt-einfach-gruppieren/)" anlegen und [Suchen](https://go.multiroute.de/handbuch/blog/2026/11/11/neu-in-multiroute-go-ausgaben-jetzt-einfach-durchsuchen/) nach Ausgaben
   
