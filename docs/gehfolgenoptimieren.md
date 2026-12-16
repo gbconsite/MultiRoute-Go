@@ -173,6 +173,21 @@ Das gilt sowohl für eine hochgeladene Reihenfolge als auch für eine
 manuell angepasste Gehfolge, die Sie mit **„Reihenfolge speichern“**
 gesichert haben.
 
+### Festgelegte Reihenfolge dauerhaft verwenden
+
+Soll eine vorhandene Zustellreihenfolge regelmäßig verwendet werden,
+können Sie die Option **„Festgelegte Reihenfolge“** auch in den
+Einstellungen der Ausgabe oder des einzelnen Verteilbezirks hinterlegen.
+
+Öffnen Sie dazu unter **Administration → Ausgaben** beziehungsweise
+**Administration → Verteilbezirke** den gewünschten Eintrag zur
+Bearbeitung und aktivieren Sie die Option.
+
+Wenn Sie anschließend mit den gespeicherten Einstellungen berechnen,
+wird die hinterlegte Reihenfolge verwendet. Die gewünschte Reihenfolge
+muss zuvor hochgeladen oder nach einer manuellen Sortierung gespeichert
+worden sein.
+
 ## Straßenseite beibehalten (Zusatzmodul)
 Eine weitere Möglichkeit - und besonders beliebt bei der Briefzustellung - ist die Möglichkeit MultiRoute Go! zu "zwingen" für eine bestimmte Straße oder innerhalb eines Ortsteils die "Straßenseite beizubehalten". Also nicht die Straßenseite zu wechseln. Bei der Sortierung von Briefen hilt das, aber auch wenn es weitere logistische Gründe gibt.
 Nach Aktivierung dieses Zusatzmoduls können Sie die bestimmten Gebäude/Straßen in der Adressverwaltung (Gebietsplanung) mit dem Lasso  <img width="32" height="29" alt="grafik" src="https://github.com/user-attachments/assets/c119d66b-89ab-443b-a1c5-fa79c9c2aed3" /> auswählen und in der Adressliste explizit für "Straßenseite beibehalten" auswählen:
