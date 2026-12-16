@@ -54,6 +54,12 @@ Bei *Bezirkskarte* und *Gehfolgen* können wir Veränderungen in der Legende unw
 Die Bezirkskarte unterstützt Zusteller bei der Orientierung im
 Verteilbezirk. Die neue Darstellung umfasst eine **Routenkarte**
 und einen **Übersichtsplan**.
+Unter **Administration → Kunden → Bezirkskarte** legen Sie fest,
+ob das PDF beide Seiten – Routenkarte und Übersichtsplan – oder
+nur eine der beiden Seiten enthalten soll.
+
+Falls Sie keinen Zugriff auf die Kundeneinstellungen haben,
+wenden Sie sich an Ihren Administrator.
 
 ### Routenkarte
 
