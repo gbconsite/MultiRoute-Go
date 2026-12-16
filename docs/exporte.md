@@ -139,6 +139,26 @@ für die Übernahme in Ihr Verlagssystem ausgeben.
 Die Hausnummernbereiche reichen jeweils bis zum letzten tatsächlich
 vorhandenen Gebäude und werden nach geraden und ungeraden Hausnummern
 unterschieden.
+
+### Aufteilung bei unterschiedlichen Bezirkszuordnungen
+
+Gehören Gebäude innerhalb einer Straße zu unterschiedlichen
+Verteilbezirken, wird der Hausnummernbereich entsprechend aufgeteilt.
+Dabei werden auch Hausnummernzusätze wie „a“ oder „b“ berücksichtigt.
+
+**Beispiel:** Die ungeraden Hausnummern von 1 bis 3 gehören zu
+Bezirk A. Nur Hausnummer 1b gehört zu Bezirk B. Der Export enthält
+dann folgende Abschnitte:
+
+| Verteilbezirk | Hausnummer von | Hausnummer bis |
+|---|---|---|
+| A | 1 | 1a |
+| B | 1b | 1b |
+| A | 1c | 3 |
+
+Das Beispiel setzt voraus, dass die genannten Hausnummern vorhanden
+sind. So bleibt erkennbar, welche Gebäude zu welchem Bezirk gehören.
+
 ### Straßenabschnittsexport aufrufen
 
 1. Wählen Sie die gewünschte Ausgabe aus.
